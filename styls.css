@@ -1,0 +1,80 @@
+h1{
+    text-align: center;
+    flex-basis: 60px;
+    background-color:wheat;
+    border-radius: 10px;
+}
+p{ 
+    background-color: grey;
+    border-radius: 15px;
+}
+p::first-line{
+    font-weight: bold;
+}
+p::first-letter{
+    font-size: 3em;
+    font-family: "Old English Text MT", "Goudy Old Style",serif;
+    float: left;
+    line-height: 0.5;
+    margin-right: 8px;
+    color: darkred;
+}
+::selection{
+    background: yellow;
+    color: red;
+}
+.servicios{
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    background-color: beige;
+    border-radius: 15px;
+}
+.servicios::before{
+    content: "--->";
+    color: blue;
+}
+.servicios::after{
+    content: "<---";
+    color: green;
+}
+ul{
+    display:flex;
+    flex-flow: row wrap;
+    justify-content: space-around;
+    align-items: center;
+    background-color:whitesmoke;
+}
+li{ 
+    flex: basis 150px;
+    text-align: center;
+    padding: 30px 10px;
+    background-color: yellow;
+    border-radius: 10px;      
+}
+li::marker{
+    color: red;
+    font-size: 25px;
+}
+a{ 
+    text-decoration: none;
+    font-size: 20px;
+    border-radius: 3px;
+    transition: all 0.5 ease;
+}
+a:link{
+    text-align: center;
+}
+a:visited{
+    color:violet;
+}
+a:focus{
+    outline: none;
+    color: black;
+    border-color: green;
+    background-color: greenyellow;
+}
+body{
+    background-color: whitesmoke;
+}
+

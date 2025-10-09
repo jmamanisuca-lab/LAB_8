@@ -1,0 +1,42 @@
+nav{
+    align-items: center;
+    border-radius: 15px;
+    background-color:whitesmoke
+}
+ul{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 30px 30px;
+}
+h1{
+    text-align: center;
+    border-radius: 15px;
+    padding: 35px 35px;
+    margin: 5px;
+    background-color: cornsilk;
+}
+.cuadro{
+    padding: 30px 30px;
+    background-color: cornsilk;
+}
+a{
+    padding: 20px 20px;
+    border-radius: 15px;
+    background-color: whitesmoke;
+}
+a:link{
+  color: green;
+  text-decoration: none;  
+}
+ a:visited{
+color: blueviolet;
+}
+a:hover{
+    color: red;
+    cursor: pointer;
+}
+a:active{
+    color: orange;
+}
+

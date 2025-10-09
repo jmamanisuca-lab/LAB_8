@@ -1,0 +1,12 @@
+div p {
+        margin: 6px;
+        color:blueviolet;
+}
+h2+p{
+    color: darkorchid;
+    font-weight: bold;
+}
+h2~p{
+    text-align: center;
+    color: greenyellow;
+}

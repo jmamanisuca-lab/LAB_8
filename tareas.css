@@ -1,0 +1,53 @@
+body{ 
+    text-align: center;
+     background-color: azure;
+}
+ul{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+ }
+ ul li{ 
+    display: inline-block;
+    border-radius: 15px;
+ }
+ a{ 
+    padding: 25px 25px;
+    border-radius: 15px;
+    color: black;
+    text-align: center;
+    text-decoration: none;
+    background-color: blueviolet;
+ }
+ h1{
+    text-align: center;
+    display: inline-block;
+    border-radius: 15px;
+    background-color: aqua;
+ }
+ ol li a{   
+   display: inline-block;     
+    background-color: gold;
+    margin: 20px;
+    border-radius: 10px;   
+ }
+ .impar{
+   background-color: grey;
+ }
+ a:visited{
+    color: red;
+ }
+ a:focus{
+    background-color:grey;
+ }
+ ol li a:focus{
+     cursor: pointer;
+     background-color: grey;
+   } 
+   ol li:visited{
+      content:"V" ;
+   }
+ ol li::before{
+   content: "===>";
+ }
+ 
